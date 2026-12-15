@@ -26,5 +26,5 @@ I also love volunteering, organizing events, and connecting with people. I belie
 
 ### 📬 Where to find me
 
-- 💼 LinkedIn: www.linkedin.com/in/miriam-susu-4ab188287
+- 💼 LinkedIn: www.linkedin.com/in/miriam-susu
 - 📧 Email: miriam.adelina.susu@gmail.com
