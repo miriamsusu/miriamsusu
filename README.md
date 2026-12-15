@@ -1,6 +1,6 @@
 ### 👋 Hi there
 
-- 🎓 First-year Computer Science Student @ CS UBB
+- 🎓 Second-year Computer Science Student @ CS UBB
 - 💻 Currently learning and building impactful projects
 - 🌱 Exploring and figuring out what I want to specialize in
 
